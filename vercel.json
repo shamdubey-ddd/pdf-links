@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/ecosystem_storybook_pindora",
+      "destination": "/ecosystem_storybook_pindora.pdf"
+    }
+  ]
+}
